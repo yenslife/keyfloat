@@ -1,0 +1,7 @@
+[project]
+name = "keyfloat-packaging"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "dmgbuild>=2.0.0",
+]

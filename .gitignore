@@ -1,0 +1,33 @@
+# Swift、Xcode 與安裝包
+.build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+*.xcarchive/
+*.dmg
+*.dmg.sha256
+*.pkg
+
+# macOS 本機檔案
+.DS_Store
+._*
+
+# 本機設定、簽章與憑證
+.env*
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.key
+*.keychain
+*.keychain-db
+
+# DMG 打包工具的 Python 環境
+.venv/
+__pycache__/
+*.py[cod]
