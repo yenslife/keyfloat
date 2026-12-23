@@ -45,8 +45,12 @@ for size in [16,32,128,256,512] {
 }
 
 for scale:CGFloat in [1,2] {
-    try paint(740,490,scale,scale == 1 ? "Assets/Install.png" : "Assets/Install@2x.png") {
-        fill(CGRect(x:0,y:0,width:740,height:490),0,0xfaf7ef,0xe1f1ec)
+    try paint(740,556,scale,scale == 1 ? "Assets/Install.png" : "Assets/Install@2x.png") {
+        fill(CGRect(x:0,y:0,width:740,height:556),0,0xfaf7ef,0xe1f1ec)
+        fill(CGRect(x:32,y:10,width:676,height:52),12,0xebece2,0xe8efe8)
+        label("Not notarized. If you trust this copy, see Privacy & Security → Open Anyway.",14,.medium,370,37,0x244e4d)
+        label("此版本未經 Apple 公證。若信任來源且出現「無法驗證」，請至「隱私權與安全性」→「強制打開」。",12,.medium,370,17,0x244e4d)
+        NSGraphicsContext.current!.cgContext.translateBy(x:0,y:66)
         label("KeyFloat",43,.bold,370,413,0x103f43)
         label("Real-time 3D keyboards for macOS",15,.medium,370,391,0x436a69)
         for i in [1,2,0] {

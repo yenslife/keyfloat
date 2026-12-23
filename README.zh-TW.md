@@ -10,7 +10,17 @@ KeyFloat 是一款為 ASMR Coding 打造的 macOS 即時 3D 鍵盤浮窗。用 M
 
 KeyFloat 是獨立開發的非官方作品，未獲 NuPhy 授權或贊助。
 
-## 使用
+## 在 Apple 晶片 Mac 上安裝
+
+[下載 v0.5 DMG](https://github.com/yenslife/keyfloat/releases/tag/v0.5)，適用於 macOS 14 以上。這版使用開發簽章，尚未經過 Apple 公證。
+
+1. 確認下載來源，並依檔名核對發行頁列出的 SHA-256。打開 DMG，將 KeyFloat 拖入「應用程式」，再從該處打開。
+2. 如果看到「Apple 無法驗證」的提示，先關閉提示。**只有在你信任這份檔案時**，才前往「系統設定」→「隱私權與安全性」，向下捲動至 KeyFloat，按「強制打開」，再依提示確認。
+3. 如果雜湊值不符、系統提示檔案已損壞或含有惡意軟體，或找不到「強制打開」，請停止安裝，保留 Gatekeeper 防護。詳見 [Apple 官方說明](https://support.apple.com/zh-tw/102445)。
+
+「播放示範」不需要輸入監控。只有需要在其他 App 打字時同步顯示按鍵，才需要另外授權。
+
+## 從原始碼建置與使用
 
 1. 需要 macOS 14 以上及 Swift 編譯器。有唯一 Apple Development 身分時，執行 `sh build.sh --development`。首次試用也可以 `sh build.sh` 建置臨時簽章版。請先結束舊版，再雙擊 `dist/KeyFloat.app`。腳本會阻止用臨時簽章覆蓋已使用 Apple 簽章的版本。
 2. 在控制視窗選「播放示範」，不用授權。直接拖曳鍵盤即可移動，會記住螢幕與相對位置。選「位置」中的角落可重設定位。開始錄影前可勾選「鎖定位置（滑鼠穿透）」，取消勾選即可再拖曳。

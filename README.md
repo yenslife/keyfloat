@@ -16,7 +16,17 @@ KeyFloat is an independent project. It is not affiliated with, sponsored by or e
 |---|---|---|
 | ![Black low-profile keyboard](Assets/model-1.png) | ![Clear case](Assets/model-0.png) | ![Silver deck and black keys](Assets/model-2.png) |
 
-## Get started
+## Install on Apple silicon
+
+[Download the v0.5 DMG](https://github.com/yenslife/keyfloat/releases/tag/v0.5) for macOS 14 or later. The app is development-signed and has not been notarized by Apple.
+
+1. Check the download source and SHA-256 against the entry for your filename on the release page. Open the DMG, drag KeyFloat to **Applications**, then open it from there.
+2. If macOS says Apple cannot verify KeyFloat, dismiss the alert. **Only if you trust this copy**, go to **System Settings → Privacy & Security**, scroll down to KeyFloat and click **Open Anyway**. Confirm when prompted.
+3. If the hash differs, macOS reports damage or malware, or the exception is unavailable, stop. Do not disable Gatekeeper. See [Apple’s guidance](https://support.apple.com/en-us/102445).
+
+**Play Demo** works without Input Monitoring. Enable live keys only if you want the overlay to react while you type in other apps.
+
+## Build from source
 
 Requires macOS 14 or later. To build locally, install Xcode Command Line Tools. Run these commands from the project root.
 
@@ -26,8 +36,6 @@ open dist/KeyFloat.app
 ```
 
 The default build is ad hoc signed. If you have exactly one valid Apple Development signing identity, use `sh build.sh --development` instead. Quit the running app before replacing it. Keep the signing identity consistent across updates to reduce permission prompts.
-
-If you have a compatible DMG, open it and drag KeyFloat into Applications. The current local build targets Apple silicon. It uses a development signature and has not been notarized. For public distribution, follow [Apple’s signing and notarization guidance](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
 
 ## Record a session
 
